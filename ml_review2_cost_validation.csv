@@ -1,0 +1,23 @@
+check,max_abs_diff
+"batch COS vs cos_put_price, VG",7.460698725481052e-14
+"batch cf_alg_order vs alg_order, VG",2.1316282072803006e-14
+"batch cf_alg_order vs dataset column, VG",2.1316282072803006e-14
+"adaptive none delta=1e-06: 4 implementations, VG",2.842170943040401e-14
+"adaptive none delta=1e-07: 4 implementations, VG",2.842170943040401e-14
+"adaptive exp_p6 delta=1e-06: 4 implementations, VG",4.085620730620576e-14
+"adaptive exp_p6 delta=1e-07: 4 implementations, VG",6.217248937900877e-14
+"batch COS vs cos_put_price, CGMY",8.881784197001252e-14
+"batch cf_alg_order vs alg_order, CGMY",1.7053025658242404e-13
+"batch cf_alg_order vs dataset column, CGMY",1.7053025658242404e-13
+"adaptive none delta=1e-06: 4 implementations, CGMY",2.842170943040401e-14
+"adaptive none delta=1e-07: 4 implementations, CGMY",2.842170943040401e-14
+"adaptive exp_p6 delta=1e-06: 4 implementations, CGMY",4.085620730620576e-14
+"adaptive exp_p6 delta=1e-07: 4 implementations, CGMY",4.263256414560601e-14
+"batch COS vs cos_put_price, NIG",3.907985046680551e-14
+"batch cf_alg_order vs alg_order, NIG",8.526512829121202e-14
+"batch cf_alg_order vs dataset column, NIG",8.526512829121202e-14
+"adaptive none delta=1e-06: 4 implementations, NIG",2.1316282072803006e-14
+"adaptive none delta=1e-07: 4 implementations, NIG",1.7763568394002505e-14
+"adaptive exp_p6 delta=1e-06: 4 implementations, NIG",3.197442310920451e-14
+"adaptive exp_p6 delta=1e-07: 4 implementations, NIG",3.552713678800501e-14
+tree_.predict vs estimator.predict (N after quantile),0.0

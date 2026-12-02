@@ -1,0 +1,49 @@
+set,held_out,mode,method,measured_us,model_us,success,margin,model_over_measured,within_15pct
+final,VG,batch,learned C2 T=25 CAL-F,142.73080577113026,142.7155458546083,99.9784436300927,3.0,0.9998930860339539,True
+final,VG,batch,"fixed none, N calibrated on training families",143.33486916667192,137.98533350927755,,,0.9626780581131738,True
+final,VG,batch,"adaptive doubling none, delta=1e-06 [independent]",104.35302133223644,102.79088316891672,,,0.9850302545783871,True
+final,VG,batch,"adaptive doubling none, delta=1e-06 [reuse]",53.46547379486679,52.90401847724152,,,0.9894987310917803,True
+final,VG,batch,"adaptive doubling none, delta=1e-07 [independent]",157.95968957189137,155.88466012241602,,,0.9868635507255099,True
+final,VG,batch,"adaptive doubling none, delta=1e-07 [reuse]",91.69363892330232,79.4023497229242,,,0.8659526511903488,True
+final,VG,batch,"fixed exp_p6, N calibrated on training families",101.17453482928725,92.66433346783742,,,0.9158859353708997,True
+final,VG,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",156.59320436612393,145.5176778008671,,,0.9292719846299229,True
+final,VG,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",80.81227096187533,74.85210848918247,,,0.9262468137356927,True
+final,VG,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",221.57325565844684,203.7437565961839,,,0.9195322602934222,True
+final,VG,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",114.58162685198134,104.2738358614665,,,0.9100397570386163,True
+final,VG,single,learned C2 T=25 CAL-F,388.08349442357814,397.6456549329062,,,1.024639441374673,True
+final,VG,single,"adaptive doubling none, delta=1e-06 [independent]",152.6595054504772,157.59035401667157,,,1.0322996498098438,True
+final,VG,single,"adaptive doubling none, delta=1e-06 [reuse]",136.4098279736936,117.27083862448733,,,0.8596949381616609,True
+final,VG,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",372.3541546302537,245.7431789177159,,,0.6599716314747125,False
+final,VG,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",274.2640014427403,191.44449227799973,,,0.6980299684644129,False
+final,CGMY,batch,learned C2 T=25 CAL-F,139.3939889193534,129.48263241883967,99.9782466826191,4.0,0.9288968155847239,True
+final,CGMY,batch,"fixed none, N calibrated on training families",230.15889884936036,206.7828750004992,,,0.8984352811656401,True
+final,CGMY,batch,"adaptive doubling none, delta=1e-06 [independent]",91.54524689705178,91.00207220347652,,,0.9940665986276044,True
+final,CGMY,batch,"adaptive doubling none, delta=1e-06 [reuse]",47.90027019901459,47.564193130357765,,,0.9929838168498736,True
+final,CGMY,batch,"adaptive doubling none, delta=1e-07 [independent]",121.60001085795201,119.78738545408483,,,0.9850935424176515,True
+final,CGMY,batch,"adaptive doubling none, delta=1e-07 [reuse]",62.735996282829035,61.84189755623076,,,0.9857482341944892,True
+final,CGMY,batch,"fixed exp_p6, N calibrated on training families",148.50383400872482,137.9969789995812,,,0.9292485942920077,True
+final,CGMY,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",244.62326886936657,220.57001917098873,,,0.9016722742298783,True
+final,CGMY,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",114.59062085522403,113.475124860456,,,0.9902653813510849,True
+final,CGMY,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",326.5021570441786,325.8075721362278,,,0.997872648333356,True
+final,CGMY,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",173.98100195192038,165.6044543737521,,,0.9518536651462489,True
+final,CGMY,single,learned C2 T=25 CAL-F,373.2361753160755,363.79202113797265,,,0.974696573369114,True
+final,CGMY,single,"adaptive doubling none, delta=1e-06 [independent]",119.47200012703738,112.15968212733668,,,0.9387947134732377,True
+final,CGMY,single,"adaptive doubling none, delta=1e-06 [reuse]",107.95119063307841,91.52784089868268,,,0.8478631904096546,False
+final,CGMY,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",464.70152058949077,481.9514967190722,,,1.0371205502140368,True
+final,CGMY,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",342.40965032950044,337.0833389150599,,,0.9844446223717264,True
+final,NIG,batch,learned C2 T=25 CAL-F,34.71403889615515,29.924515868686985,100.0,3.0,0.862029219884332,True
+final,NIG,batch,"fixed none, N calibrated on training families",93.8980112236484,91.42404148587956,,,0.9736525864016834,True
+final,NIG,batch,"adaptive doubling none, delta=1e-06 [independent]",21.569924424030287,21.162403996236275,,,0.9811070071557595,True
+final,NIG,batch,"adaptive doubling none, delta=1e-06 [reuse]",13.7972192120684,11.880698400629045,,,0.8610936898238901,True
+final,NIG,batch,"adaptive doubling none, delta=1e-07 [independent]",26.63268531183863,24.79566712814713,,,0.9310239218395706,True
+final,NIG,batch,"adaptive doubling none, delta=1e-07 [reuse]",14.161096119420446,13.698029599945034,,,0.9673000934694339,True
+final,NIG,batch,"fixed exp_p6, N calibrated on training families",94.94882095082146,93.29708345467223,,,0.9826039177779287,True
+final,NIG,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",91.50319457653563,85.75105186012226,,,0.937137247032374,True
+final,NIG,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",48.19523046279958,44.072818745505444,,,0.9144643219316879,True
+final,NIG,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",132.7236680330037,128.05951303495928,,,0.9648581517737695,True
+final,NIG,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",68.16063715410509,64.87767955042636,,,0.9518349924421003,True
+final,NIG,single,learned C2 T=25 CAL-F,281.3124835180739,322.94448465108866,,,1.1479920144757456,True
+final,NIG,single,"adaptive doubling none, delta=1e-06 [independent]",91.61115546400347,86.31249268849692,,,0.9421613803617122,True
+final,NIG,single,"adaptive doubling none, delta=1e-06 [reuse]",77.05551494533816,72.59733198831479,,,0.942143233223658,True
+final,NIG,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",238.65965583051246,207.08333856115735,,,0.8676931081649616,True
+final,NIG,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",200.40965561444563,170.20149001230794,,,0.8492679132174494,False

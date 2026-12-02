@@ -1,0 +1,13 @@
+n,method,within_tol,mean_N
+445,"H1' rule, planned features",69.88764044943821,126.13483146067416
+445,H1' rule without s_analytic,75.95505617977528,140.45842696629214
+445,"fixed none, N=256",97.52808988764045,256.0
+445,"fixed none, N=512",100.0,512.0
+445,"fixed none, N=1024",100.0,1024.0
+445,"fixed none, N=1536",100.0,1536.0
+445,"fixed exp_p6, N=256",28.314606741573034,256.0
+445,"fixed exp_p6, N=512",94.15730337078652,512.0
+445,"fixed exp_p6, N=1024",100.0,1024.0
+445,"fixed exp_p6, N=1536",100.0,1536.0
+445,"adaptive doubling none, stop |dP|<1e-06",100.0,311.80224719101125
+445,"adaptive doubling exp_p6, stop |dP|<1e-06",100.0,929.3662921348315

@@ -1,0 +1,5 @@
+scope,mode,baseline,baseline_success,learned_success,saving_us_per_option,learned_oneoff_seconds,baseline_oneoff_seconds,break_even_options,break_even_options_incremental
+headline,single,"adaptive doubling none, delta=1e-06 [reuse]",99.90624549257176,99.98557622962643,-269.02086289452984,653.9318782918573,0.0,inf,inf
+headline,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.90624549257176,99.98557622962643,-63.23075261718335,653.9318782918573,0.0,inf,inf
+six-seed mean,single,"adaptive doubling none, delta=1e-06 [reuse]",99.90624549257176,99.98437424876197,-268.4304659705689,653.9318782918573,0.0,inf,inf
+six-seed mean,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.90624549257176,99.98437424876197,-62.526675647819054,653.9318782918573,0.0,inf,inf

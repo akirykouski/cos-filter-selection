@@ -1,0 +1,161 @@
+scope,held_out,mode,baseline,learned_success,baseline_success,learned_us,baseline_us,comparable_reliability,learned_cheaper,reduces_cost_at_comparable_reliability
+headline,VG,single,"fixed none, N calibrated on training families",99.9784436300927,99.65509808148308,409.87210315190106,156.54184001808363,True,False,False
+headline,VG,batch,"fixed none, N calibrated on training families",99.9784436300927,99.65509808148308,134.04342464855085,133.37608298752457,True,False,False
+headline,VG,single,"adaptive doubling none, delta=1e-06 [independent]",99.9784436300927,99.74132356111232,409.87210315190106,214.9169723438179,True,False,False
+headline,VG,batch,"adaptive doubling none, delta=1e-06 [independent]",99.9784436300927,99.74132356111232,134.04342464855085,99.68669328853493,True,False,False
+headline,VG,single,"adaptive doubling none, delta=1e-06 [reuse]",99.9784436300927,99.74132356111232,409.87210315190106,152.4824066993831,True,False,False
+headline,VG,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.9784436300927,99.74132356111232,134.04342464855085,51.427058958436724,True,False,False
+headline,VG,single,"adaptive doubling none, delta=1e-07 [independent]",99.9784436300927,100.0,409.87210315190106,280.02646974896027,True,False,False
+headline,VG,batch,"adaptive doubling none, delta=1e-07 [independent]",99.9784436300927,100.0,134.04342464855085,151.09612307351966,True,True,True
+headline,VG,single,"adaptive doubling none, delta=1e-07 [reuse]",99.9784436300927,100.0,409.87210315190106,187.75230259802188,True,False,False
+headline,VG,batch,"adaptive doubling none, delta=1e-07 [reuse]",99.9784436300927,100.0,134.04342464855085,77.0641963841708,True,False,False
+headline,VG,single,"fixed exp_p6, N calibrated on training families",99.9784436300927,99.00840698426386,409.87210315190106,128.23617241034907,True,False,False
+headline,VG,batch,"fixed exp_p6, N calibrated on training families",99.9784436300927,99.00840698426386,134.04342464855085,88.81512499647215,True,False,False
+headline,VG,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.9784436300927,99.9568872601854,409.87210315190106,315.20894961916787,True,False,False
+headline,VG,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.9784436300927,99.9568872601854,134.04342464855085,141.41076812880235,True,True,True
+headline,VG,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.9784436300927,99.9568872601854,409.87210315190106,234.739242231058,True,False,False
+headline,VG,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.9784436300927,99.9568872601854,134.04342464855085,72.54852840552333,True,False,False
+headline,VG,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.9784436300927,100.0,409.87210315190106,393.67110520995965,True,False,False
+headline,VG,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.9784436300927,100.0,134.04342464855085,198.2788722935415,True,True,True
+headline,VG,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.9784436300927,100.0,409.87210315190106,283.39304543500674,True,False,False
+headline,VG,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.9784436300927,100.0,134.04342464855085,100.92419275866312,True,False,False
+headline,CGMY,single,"fixed none, N calibrated on training families",99.9782466826191,99.5431803350011,405.3538412212059,222.5693315267563,True,False,False
+headline,CGMY,batch,"fixed none, N calibrated on training families",99.9782466826191,99.5431803350011,125.83367472487109,201.26395800616592,True,True,True
+headline,CGMY,single,"adaptive doubling none, delta=1e-06 [independent]",99.9782466826191,99.9782466826191,405.3538412212059,186.6925684437029,True,False,False
+headline,CGMY,batch,"adaptive doubling none, delta=1e-06 [independent]",99.9782466826191,99.9782466826191,125.83367472487109,87.29402448862774,True,False,False
+headline,CGMY,single,"adaptive doubling none, delta=1e-06 [reuse]",99.9782466826191,99.9782466826191,405.3538412212059,134.78972386164546,True,False,False
+headline,CGMY,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.9782466826191,99.9782466826191,125.83367472487109,46.227759209257194,True,False,False
+headline,CGMY,single,"adaptive doubling none, delta=1e-07 [independent]",99.9782466826191,100.0,405.3538412212059,222.2093431561749,True,False,False
+headline,CGMY,batch,"adaptive doubling none, delta=1e-07 [independent]",99.9782466826191,100.0,125.83367472487109,114.8869666827259,True,False,False
+headline,CGMY,single,"adaptive doubling none, delta=1e-07 [reuse]",99.9782466826191,100.0,405.3538412212059,154.46792645990385,True,False,False
+headline,CGMY,batch,"adaptive doubling none, delta=1e-07 [reuse]",99.9782466826191,100.0,125.83367472487109,60.047241274364374,True,False,False
+headline,CGMY,single,"fixed exp_p6, N calibrated on training families",99.9782466826191,99.30389384381118,405.3538412212059,172.3126624710858,True,False,False
+headline,CGMY,batch,"fixed exp_p6, N calibrated on training families",99.9782466826191,99.30389384381118,125.83367472487109,134.9563539843075,True,True,True
+headline,CGMY,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.9782466826191,99.9782466826191,405.3538412212059,402.4467627718717,True,False,False
+headline,CGMY,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.9782466826191,99.9782466826191,125.83367472487109,215.01979927431788,True,True,True
+headline,CGMY,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.9782466826191,99.9782466826191,405.3538412212059,285.92396635950075,True,False,False
+headline,CGMY,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.9782466826191,99.9782466826191,125.83367472487109,110.55266389573953,True,False,False
+headline,CGMY,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.9782466826191,100.0,405.3538412212059,532.1295351893078,True,True,True
+headline,CGMY,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.9782466826191,100.0,125.83367472487109,317.51495657706187,True,True,True
+headline,CGMY,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.9782466826191,100.0,405.3538412212059,361.4103129648439,True,False,False
+headline,CGMY,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.9782466826191,100.0,125.83367472487109,161.77318756616134,True,True,True
+headline,NIG,single,"fixed none, N calibrated on training families",100.0,100.0,297.236733512029,106.59017910559972,True,False,False
+headline,NIG,batch,"fixed none, N calibrated on training families",100.0,100.0,29.41761370943145,88.34389602998272,True,True,True
+headline,NIG,single,"adaptive doubling none, delta=1e-06 [independent]",100.0,100.0,297.236733512029,107.02534443551313,True,False,False
+headline,NIG,batch,"adaptive doubling none, delta=1e-06 [independent]",100.0,100.0,29.41761370943145,20.624995504827268,True,False,False
+headline,NIG,single,"adaptive doubling none, delta=1e-06 [reuse]",100.0,100.0,297.236733512029,88.3735312870385,True,False,False
+headline,NIG,batch,"adaptive doubling none, delta=1e-06 [reuse]",100.0,100.0,29.41761370943145,11.614420879873615,True,False,False
+headline,NIG,single,"adaptive doubling none, delta=1e-07 [independent]",100.0,100.0,297.236733512029,115.05616360791214,True,False,False
+headline,NIG,batch,"adaptive doubling none, delta=1e-07 [independent]",100.0,100.0,29.41761370943145,24.10202168562343,True,False,False
+headline,NIG,single,"adaptive doubling none, delta=1e-07 [reuse]",100.0,100.0,297.236733512029,94.11870367165261,True,False,False
+headline,NIG,batch,"adaptive doubling none, delta=1e-07 [reuse]",100.0,100.0,29.41761370943145,13.391215252208767,True,False,False
+headline,NIG,single,"fixed exp_p6, N calibrated on training families",100.0,100.0,297.236733512029,127.18067349245148,True,False,False
+headline,NIG,batch,"fixed exp_p6, N calibrated on training families",100.0,100.0,29.41761370943145,88.51800003321841,True,True,True
+headline,NIG,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",100.0,100.0,297.236733512029,251.2154507144342,True,False,False
+headline,NIG,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",100.0,100.0,29.41761370943145,82.7622509124733,True,True,True
+headline,NIG,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",100.0,100.0,297.236733512029,200.40372198667512,True,False,False
+headline,NIG,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",100.0,100.0,29.41761370943145,43.13807182063522,True,True,True
+headline,NIG,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",100.0,100.0,297.236733512029,317.9429123353124,True,True,True
+headline,NIG,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",100.0,100.0,29.41761370943145,123.69826001750776,True,True,True
+headline,NIG,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",100.0,100.0,297.236733512029,245.30114621947178,True,False,False
+headline,NIG,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",100.0,100.0,29.41761370943145,63.897944986078485,True,True,True
+headline,pooled,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.98557622962643,99.97836434443964,370.76405385664555,322.7628459940462,True,False,False
+headline,pooled,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.98557622962643,99.97836434443964,96.38600902419786,146.23105382506165,True,True,True
+headline,pooled,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.98557622962643,99.97836434443964,370.76405385664555,240.24354903092524,True,False,False
+headline,pooled,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.98557622962643,99.97836434443964,96.38600902419786,75.32759928829356,True,False,False
+headline,pooled,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.98557622962643,100.0,370.76405385664555,414.28785622722825,True,True,True
+headline,pooled,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.98557622962643,100.0,96.38600902419786,212.90602104684504,True,True,True
+headline,pooled,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.98557622962643,100.0,370.76405385664555,296.538861493476,True,False,False
+headline,pooled,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.98557622962643,100.0,96.38600902419786,108.73403712207019,True,True,True
+headline,pooled,single,"adaptive doubling none, delta=1e-06 [independent]",99.98557622962643,99.90624549257176,370.76405385664555,169.53360136846234,True,False,False
+headline,pooled,batch,"adaptive doubling none, delta=1e-06 [independent]",99.98557622962643,99.90624549257176,96.38600902419786,69.1786333424986,True,False,False
+headline,pooled,single,"adaptive doubling none, delta=1e-06 [reuse]",99.98557622962643,99.90624549257176,370.76405385664555,125.21013234742611,True,False,False
+headline,pooled,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.98557622962643,99.90624549257176,96.38600902419786,36.40948393674875,True,False,False
+headline,pooled,single,"adaptive doubling none, delta=1e-07 [independent]",99.98557622962643,100.0,370.76405385664555,205.7730550381506,True,False,False
+headline,pooled,batch,"adaptive doubling none, delta=1e-07 [independent]",99.98557622962643,100.0,96.38600902419786,96.68705186665117,True,True,True
+headline,pooled,single,"adaptive doubling none, delta=1e-07 [reuse]",99.98557622962643,100.0,370.76405385664555,145.45229970345832,True,False,False
+headline,pooled,batch,"adaptive doubling none, delta=1e-07 [reuse]",99.98557622962643,100.0,96.38600902419786,50.161495873514205,True,False,False
+headline,pooled,single,"fixed exp_p6, N calibrated on training families",99.98557622962643,99.43747295543055,370.76405385664555,142.49642517389594,True,False,False
+headline,pooled,batch,"fixed exp_p6, N calibrated on training families",99.98557622962643,99.43747295543055,96.38600902419786,104.01313026671694,True,True,True
+headline,pooled,single,"fixed none, N calibrated on training families",99.98557622962643,99.73316024808885,370.76405385664555,161.75258489335894,True,False,False
+headline,pooled,batch,"fixed none, N calibrated on training families",99.98557622962643,99.73316024808885,96.38600902419786,140.84626442754154,True,True,True
+six-seed mean,VG,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.99640727168212,99.9568872601854,410.6581125574974,315.20894961916787,True,False,False
+six-seed mean,VG,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.99640727168212,99.9568872601854,134.68134581697203,141.41076812880235,True,True,True
+six-seed mean,VG,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.99640727168212,99.9568872601854,410.6581125574974,234.739242231058,True,False,False
+six-seed mean,VG,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.99640727168212,99.9568872601854,134.68134581697203,72.54852840552333,True,False,False
+six-seed mean,VG,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.99640727168212,100.0,410.6581125574974,393.67110520995965,True,False,False
+six-seed mean,VG,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.99640727168212,100.0,134.68134581697203,198.2788722935415,True,True,True
+six-seed mean,VG,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.99640727168212,100.0,410.6581125574974,283.39304543500674,True,False,False
+six-seed mean,VG,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.99640727168212,100.0,134.68134581697203,100.92419275866312,True,False,False
+six-seed mean,VG,single,"adaptive doubling none, delta=1e-06 [independent]",99.99640727168212,99.74132356111232,410.6581125574974,214.9169723438179,True,False,False
+six-seed mean,VG,batch,"adaptive doubling none, delta=1e-06 [independent]",99.99640727168212,99.74132356111232,134.68134581697203,99.68669328853493,True,False,False
+six-seed mean,VG,single,"adaptive doubling none, delta=1e-06 [reuse]",99.99640727168212,99.74132356111232,410.6581125574974,152.4824066993831,True,False,False
+six-seed mean,VG,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.99640727168212,99.74132356111232,134.68134581697203,51.427058958436724,True,False,False
+six-seed mean,VG,single,"adaptive doubling none, delta=1e-07 [independent]",99.99640727168212,100.0,410.6581125574974,280.02646974896027,True,False,False
+six-seed mean,VG,batch,"adaptive doubling none, delta=1e-07 [independent]",99.99640727168212,100.0,134.68134581697203,151.09612307351966,True,True,True
+six-seed mean,VG,single,"adaptive doubling none, delta=1e-07 [reuse]",99.99640727168212,100.0,410.6581125574974,187.75230259802188,True,False,False
+six-seed mean,VG,batch,"adaptive doubling none, delta=1e-07 [reuse]",99.99640727168212,100.0,134.68134581697203,77.0641963841708,True,False,False
+six-seed mean,VG,single,"fixed exp_p6, N calibrated on training families",99.99640727168212,99.00840698426386,410.6581125574974,128.23617241034907,True,False,False
+six-seed mean,VG,batch,"fixed exp_p6, N calibrated on training families",99.99640727168212,99.00840698426386,134.68134581697203,88.81512499647215,True,False,False
+six-seed mean,VG,single,"fixed none, N calibrated on training families",99.99640727168212,99.65509808148308,410.6581125574974,156.54184001808363,True,False,False
+six-seed mean,VG,batch,"fixed none, N calibrated on training families",99.99640727168212,99.65509808148308,134.68134581697203,133.37608298752457,True,False,False
+six-seed mean,CGMY,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.96374447103183,99.9782466826191,403.5962048265297,402.4467627718717,True,False,False
+six-seed mean,CGMY,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.96374447103183,99.9782466826191,123.29844288780085,215.01979927431788,True,True,True
+six-seed mean,CGMY,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.96374447103183,99.9782466826191,403.5962048265297,285.92396635950075,True,False,False
+six-seed mean,CGMY,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.96374447103183,99.9782466826191,123.29844288780085,110.55266389573953,True,False,False
+six-seed mean,CGMY,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.96374447103183,100.0,403.5962048265297,532.1295351893078,True,True,True
+six-seed mean,CGMY,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.96374447103183,100.0,123.29844288780085,317.51495657706187,True,True,True
+six-seed mean,CGMY,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.96374447103183,100.0,403.5962048265297,361.4103129648439,True,False,False
+six-seed mean,CGMY,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.96374447103183,100.0,123.29844288780085,161.77318756616134,True,True,True
+six-seed mean,CGMY,single,"adaptive doubling none, delta=1e-06 [independent]",99.96374447103183,99.9782466826191,403.5962048265297,186.6925684437029,True,False,False
+six-seed mean,CGMY,batch,"adaptive doubling none, delta=1e-06 [independent]",99.96374447103183,99.9782466826191,123.29844288780085,87.29402448862774,True,False,False
+six-seed mean,CGMY,single,"adaptive doubling none, delta=1e-06 [reuse]",99.96374447103183,99.9782466826191,403.5962048265297,134.78972386164546,True,False,False
+six-seed mean,CGMY,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.96374447103183,99.9782466826191,123.29844288780085,46.227759209257194,True,False,False
+six-seed mean,CGMY,single,"adaptive doubling none, delta=1e-07 [independent]",99.96374447103183,100.0,403.5962048265297,222.2093431561749,True,False,False
+six-seed mean,CGMY,batch,"adaptive doubling none, delta=1e-07 [independent]",99.96374447103183,100.0,123.29844288780085,114.8869666827259,True,False,False
+six-seed mean,CGMY,single,"adaptive doubling none, delta=1e-07 [reuse]",99.96374447103183,100.0,403.5962048265297,154.46792645990385,True,False,False
+six-seed mean,CGMY,batch,"adaptive doubling none, delta=1e-07 [reuse]",99.96374447103183,100.0,123.29844288780085,60.047241274364374,True,False,False
+six-seed mean,CGMY,single,"fixed exp_p6, N calibrated on training families",99.96374447103183,99.30389384381118,403.5962048265297,172.3126624710858,True,False,False
+six-seed mean,CGMY,batch,"fixed exp_p6, N calibrated on training families",99.96374447103183,99.30389384381118,123.29844288780085,134.9563539843075,True,True,True
+six-seed mean,CGMY,single,"fixed none, N calibrated on training families",99.96374447103183,99.5431803350011,403.5962048265297,222.5693315267563,True,False,False
+six-seed mean,CGMY,batch,"fixed none, N calibrated on training families",99.96374447103183,99.5431803350011,123.29844288780085,201.26395800616592,True,True,True
+six-seed mean,NIG,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.99280057595392,100.0,297.2326749629663,251.2154507144342,True,False,False
+six-seed mean,NIG,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.99280057595392,100.0,29.397665288850305,82.7622509124733,True,True,True
+six-seed mean,NIG,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.99280057595392,100.0,297.2326749629663,200.40372198667512,True,False,False
+six-seed mean,NIG,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.99280057595392,100.0,29.397665288850305,43.13807182063522,True,True,True
+six-seed mean,NIG,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.99280057595392,100.0,297.2326749629663,317.9429123353124,True,True,True
+six-seed mean,NIG,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.99280057595392,100.0,29.397665288850305,123.69826001750776,True,True,True
+six-seed mean,NIG,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.99280057595392,100.0,297.2326749629663,245.30114621947178,True,False,False
+six-seed mean,NIG,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.99280057595392,100.0,29.397665288850305,63.897944986078485,True,True,True
+six-seed mean,NIG,single,"adaptive doubling none, delta=1e-06 [independent]",99.99280057595392,100.0,297.2326749629663,107.02534443551313,True,False,False
+six-seed mean,NIG,batch,"adaptive doubling none, delta=1e-06 [independent]",99.99280057595392,100.0,29.397665288850305,20.624995504827268,True,False,False
+six-seed mean,NIG,single,"adaptive doubling none, delta=1e-06 [reuse]",99.99280057595392,100.0,297.2326749629663,88.3735312870385,True,False,False
+six-seed mean,NIG,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.99280057595392,100.0,29.397665288850305,11.614420879873615,True,False,False
+six-seed mean,NIG,single,"adaptive doubling none, delta=1e-07 [independent]",99.99280057595392,100.0,297.2326749629663,115.05616360791214,True,False,False
+six-seed mean,NIG,batch,"adaptive doubling none, delta=1e-07 [independent]",99.99280057595392,100.0,29.397665288850305,24.10202168562343,True,False,False
+six-seed mean,NIG,single,"adaptive doubling none, delta=1e-07 [reuse]",99.99280057595392,100.0,297.2326749629663,94.11870367165261,True,False,False
+six-seed mean,NIG,batch,"adaptive doubling none, delta=1e-07 [reuse]",99.99280057595392,100.0,29.397665288850305,13.391215252208767,True,False,False
+six-seed mean,NIG,single,"fixed exp_p6, N calibrated on training families",99.99280057595392,100.0,297.2326749629663,127.18067349245148,True,False,False
+six-seed mean,NIG,batch,"fixed exp_p6, N calibrated on training families",99.99280057595392,100.0,29.397665288850305,88.51800003321841,True,True,True
+six-seed mean,NIG,single,"fixed none, N calibrated on training families",99.99280057595392,100.0,297.2326749629663,106.59017910559972,True,False,False
+six-seed mean,NIG,batch,"fixed none, N calibrated on training families",99.99280057595392,100.0,29.397665288850305,88.34389602998272,True,True,True
+six-seed mean,pooled,single,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.98437424876197,99.97836434443964,370.44295563394786,322.7628459940462,True,False,False
+six-seed mean,pooled,batch,"adaptive doubling exp_p6, delta=1e-06 [independent]",99.98437424876197,99.97836434443964,95.75226420651455,146.23105382506165,True,True,True
+six-seed mean,pooled,single,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.98437424876197,99.97836434443964,370.44295563394786,240.24354903092524,True,False,False
+six-seed mean,pooled,batch,"adaptive doubling exp_p6, delta=1e-06 [reuse]",99.98437424876197,99.97836434443964,95.75226420651455,75.32759928829356,True,False,False
+six-seed mean,pooled,single,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.98437424876197,100.0,370.44295563394786,414.28785622722825,True,True,True
+six-seed mean,pooled,batch,"adaptive doubling exp_p6, delta=1e-07 [independent]",99.98437424876197,100.0,95.75226420651455,212.90602104684504,True,True,True
+six-seed mean,pooled,single,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.98437424876197,100.0,370.44295563394786,296.538861493476,True,False,False
+six-seed mean,pooled,batch,"adaptive doubling exp_p6, delta=1e-07 [reuse]",99.98437424876197,100.0,95.75226420651455,108.73403712207019,True,True,True
+six-seed mean,pooled,single,"adaptive doubling none, delta=1e-06 [independent]",99.98437424876197,99.90624549257176,370.44295563394786,169.53360136846234,True,False,False
+six-seed mean,pooled,batch,"adaptive doubling none, delta=1e-06 [independent]",99.98437424876197,99.90624549257176,95.75226420651455,69.1786333424986,True,False,False
+six-seed mean,pooled,single,"adaptive doubling none, delta=1e-06 [reuse]",99.98437424876197,99.90624549257176,370.44295563394786,125.21013234742611,True,False,False
+six-seed mean,pooled,batch,"adaptive doubling none, delta=1e-06 [reuse]",99.98437424876197,99.90624549257176,95.75226420651455,36.40948393674875,True,False,False
+six-seed mean,pooled,single,"adaptive doubling none, delta=1e-07 [independent]",99.98437424876197,100.0,370.44295563394786,205.7730550381506,True,False,False
+six-seed mean,pooled,batch,"adaptive doubling none, delta=1e-07 [independent]",99.98437424876197,100.0,95.75226420651455,96.68705186665117,True,True,True
+six-seed mean,pooled,single,"adaptive doubling none, delta=1e-07 [reuse]",99.98437424876197,100.0,370.44295563394786,145.45229970345832,True,False,False
+six-seed mean,pooled,batch,"adaptive doubling none, delta=1e-07 [reuse]",99.98437424876197,100.0,95.75226420651455,50.161495873514205,True,False,False
+six-seed mean,pooled,single,"fixed exp_p6, N calibrated on training families",99.98437424876197,99.43747295543055,370.44295563394786,142.49642517389594,True,False,False
+six-seed mean,pooled,batch,"fixed exp_p6, N calibrated on training families",99.98437424876197,99.43747295543055,95.75226420651455,104.01313026671694,True,True,True
+six-seed mean,pooled,single,"fixed none, N calibrated on training families",99.98437424876197,99.73316024808885,370.44295563394786,161.75258489335894,True,False,False
+six-seed mean,pooled,batch,"fixed none, N calibrated on training families",99.98437424876197,99.73316024808885,95.75226420651455,140.84626442754154,True,True,True

@@ -1,0 +1,2 @@
+load_start_A,load_end_A,load_start_B,load_end_B,spearman_single_order,spearman_batch_order,median_single_ratio,median_batch_ratio,comparability_rows,comparability_verdicts_changed,main_reduces_cost_vs_any_baseline_A_pooled_headline,main_reduces_cost_vs_any_baseline_B_pooled_headline
+45.4619140625,23.501953125,18.126953125,19.7021484375,0.999694423223835,0.9972498090145148,0.9852188238928967,0.9964246728293675,160,6,True,True

@@ -1,0 +1,24 @@
+quantity,value
+VG rows,28089
+"spearman(cf_alg_order, 2T/nu)",0.9989637512362094
+"pearson(cf_alg_order, 2T/nu)",0.9970059299539455
+abs diff median,0.12903528851357926
+abs diff p90,0.9758323775772118
+abs diff max,14.3147368033312
+rel diff median |.|,0.02195486703035488
+rel diff p90 |.|,0.08309740734778631
+rel diff max |.|,0.28440605312605594
+rel diff mean (signed),-0.035301090325485285
+share estimate below 2T/nu,1.0
+share |rel diff| > 1%,0.7902737726512158
+share |rel diff| > 5%,0.22143899747232013
+sigma^2 nu u^2/2 at u=40: min,0.26896475493269123
+sigma^2 nu u^2/2 at u=40: median,6.365622378103317
+"corr(rel diff, sigma^2 nu/2) spearman",0.9784888158951482
+local exponent at u=40 / (2T/nu): median,0.8492660122477502
+local exponent at u=400 / (2T/nu): median,0.9981668258751509
+local exponent at u=40 / (2T/nu): min,0.22564126746552596
+s_analytic VG min/max/distinct,0.5/0.5/1
+s_analytic CGMY min/max/distinct,0.150015/0.94996/27975
+s_analytic NIG min/max/distinct,0.5/0.5/1
+s_analytic CGMY max |s - (2-Y)/2|,1.1102230246251565e-16

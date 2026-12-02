@@ -1,0 +1,28 @@
+filter,T,algebraic_index_mine,algebraic_index_paper
+No filter,0.025,0.2,0.25
+No filter,0.1,1.02,1.0
+No filter,1.0,8.34,10.0
+Fejér,0.025,1.04,1.0
+Fejér,0.1,1.03,1.0
+Fejér,1.0,1.0,1.0
+Lanczos,0.025,1.27,2.0
+Lanczos,0.1,2.03,2.0
+Lanczos,1.0,2.0,2.0
+Raised cosine,0.025,2.21,2.0
+Raised cosine,0.1,2.0,2.0
+Raised cosine,1.0,2.01,2.0
+Exponential p=2,0.025,2.44,2.0
+Exponential p=2,0.1,2.27,2.0
+Exponential p=2,1.0,2.24,2.0
+Exponential p=4,0.025,5.83,4.0
+Exponential p=4,0.1,4.87,4.0
+Exponential p=4,1.0,4.12,4.0
+Exponential p=6,0.025,7.7,
+Exponential p=6,0.1,9.16,6.0
+Exponential p=6,1.0,6.28,6.0
+Vandeven p=4,0.025,4.01,4.0
+Vandeven p=4,0.1,4.22,4.0
+Vandeven p=4,1.0,3.79,4.0
+Erfc-Log p=4,0.025,3.95,4.0
+Erfc-Log p=4,0.1,4.26,4.0
+Erfc-Log p=4,1.0,4.0,4.0
