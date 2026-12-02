@@ -1,0 +1,77 @@
+{
+  "rule": "R(C2, T*, m*) with CAL-F (protocol_review2.md Section 8)",
+  "catalogue": "C2",
+  "filters": [
+    "none",
+    "exp_p6"
+  ],
+  "trees": 25,
+  "scheme": "CAL-F",
+  "features": [
+    "cf_alg_order",
+    "moneyness",
+    "T"
+  ],
+  "quantile": 0.9,
+  "margins": [
+    1.0,
+    1.25,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0,
+    16.0
+  ],
+  "target": 0.995,
+  "grid": [
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768,
+    1024,
+    1536,
+    2048,
+    3072,
+    4096
+  ],
+  "headline_seed": 20260513,
+  "seeds": [
+    20260513,
+    7,
+    101,
+    2027,
+    31337,
+    99
+  ],
+  "prediction_call": "tree_",
+  "comparable_pp": 0.5,
+  "secondary": "C2 with every T; C9 and CH at T*; CAL-R",
+  "selection_table": "ml_review2_selection.csv",
+  "tie_rule": "exact ties in predicted N go to the first filter of the catalogue (none before exp_p6)",
+  "selection_note": "T* is one global choice from the v5 CAL-F calibration subsets of all 18 (seed, held-out family) cases, by estimated batch cost only; every margin is calibrated on the training families of its own fold",
+  "fresh_sha256": {
+    "dataset_fresh_r2_base.csv": "c6a8772998b3f8672197cb6be6865ff7482fc0e7ce84f82570b236caaf5c32e0",
+    "dual_oracle_fresh_r2_audit.csv": "3efe59fa2de7bd93b55b154e01f6922e20e73abd494d665007dff3ceb3d07ef0",
+    "dataset_fresh_r2_dual_oracle.csv": "8af1526b13cd4544296ae86a5af55e068ad78c33c579388c421624cfa5f4bdca",
+    "dataset_fresh_r2.csv": "606729c2f8122a0290a40598c2a567f968fd7266de65ba8021ce91e9c0fc3fd8"
+  },
+  "grid_prices_sha256": {
+    "price_grid_v5_r2.npz": "c1c5000fd222e3c5adb974373012924edc85563ce08dd0cf2092868ff3e232c1",
+    "price_grid_fresh_r2.npz": "cebd4c29a0eed8f1c8705146ea8884111592f77f8c4271325e80f091a8280391"
+  },
+  "code_sha256": {
+    "review2.py": "fd09fe4caba53a76dc7d266c2fd8eb5e065b53aaff3094aa3115c3b181905d6b"
+  },
+  "git_head_at_select": "f6ea652d9fdf1c50731fe9c38a639627ce34ef47",
+  "timing_rule": "T* was chosen with timing run A (ml_review2_timing_runA.csv, measured under a 1-min load average of 23-45 from other processes on the shared machine). Final cost tables use whichever timing run has the lower recorded load (run A, or a later re-run B); the other is reported as a robustness check.",
+  "fresh_set_note": "F: 14,814 drawn, 13,867 accepted by the dual-oracle gate (93.61%), 1 VG row without any headline label dropped by dual_oracle_relabel.py (same rule as v5), 13,866 rows"
+}

@@ -1,0 +1,6 @@
+rows matched: 3888 of 3888 3888
+max |calibration curve v5 sweep - final| = 0.0
+cases matched: 432 margins identical: True
+calibration success identical: 0.0
+CONSISTENCY OK
+CONS_EXIT=0
